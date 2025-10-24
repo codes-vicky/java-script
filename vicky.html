@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        #a{
+            height: 200px;
+            width: 200px;
+            background-color: red;
+            animation-name: xyz;
+            animation-duration: 4s;
+        }
+        
+            @keyframes xyz{
+
+                form{
+                    background: red;}
+                    to{
+                        background: blue;
+                    }
+                
+            }
+            #b{
+                height: 300px;
+                width: 300px;
+                background-color: blueviolet;
+                animation-name: abc;
+                animation-duration: 3s ;
+                animation-iteration-count: infinite;
+                border-radius: 50%;
+                background: radial-gradient(red blue orange aqua);
+            }
+            @keyframes abc{
+                0%{
+                    background-color: red;
+                }
+                25%{background-color: blue;}
+                50%{
+                    background-color: orange;}
+                    100%{background-color: aqua;}
+                }
+            
+        
+    </style>
+</head>
+<body>
+    <div id="a"></div>
+    <div id="b"></div>
+    
+</body>
+</html>

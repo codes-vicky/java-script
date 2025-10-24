@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function square(){
+            var a=document.getElementById("t1").value;
+            a=parseInt(a);
+            var c=a*a;
+            document.getElementById("p1").innerText="square="+c;
+        }
+    </script>
+</head>
+<body>
+    enter a first number:<input type="number" id="t1"/>
+    <br/><br/>
+    <p id="p1">result:</p>
+    <button onclick="square()">submit</button>
+</body>
+</html>

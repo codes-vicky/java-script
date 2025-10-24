@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>slider</title>
+    <style>
+        .slider-container{
+            width: 100%;
+            max-width: 880px;
+            margin: 50px solid;
+            position: relative;
+            overflow: hidden;
+            display: fle;
+}
+        .slide img{
+            display: block;
+            width: 100%;
+        }
+        .prev .next{
+            position: absolute;
+            top: 50px;
+            transform: translateY(-50%);
+            color: white;
+            border: none;
+            cursor: pointer;
+            z-index: 100;
+        }
+        .prev{
+            left: 10px;
+        }
+        .next{
+            right: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <center><h1>welcome to slider in javascript</h1></center>
+    <div class="slider-container">
+        <div class="slide">
+            <img src="" alt="" id="sliderimage">
+        </div>
+        <button class="prev" onclick="prevImage()">&laquo;:prev</button>
+        <button class="next" onclick="nextImage()"> Next&raquo;</button>
+
+    </div>
+    <script>
+    const images=[`logo.svg`,`netflix.png`,`netflix cwh.jpg`];
+    let currentIndex=0;
+    function loadImage(){
+    const sliderimage=document.getElementById("sliderimage");
+    sliderimage.src=images[currentIndex];
+}
+function prevImage(){
+        currentIndex--;
+        if(currentIndex<0){
+            currentIndex=images.length-1;
+        }
+        loadImage();
+}
+function nextImage(){
+        currentIndex++;
+        if(currentIndex>=images.length){
+           currentIndex=0;
+        }
+        loadImage();
+
+    }
+    setInterval(nextImage,1000);//to use setintervalcontinue image move
+window.onload= function(){
+loadImage();
+}
+    
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function add()
+        {
+            var a=document.getElementById("t1").value;
+            var b=document.getElementById("t2").value;
+            a=parseInt(a);
+            b=parseInt(b);
+            var c=a+b;
+
+           // document.getElementById("p1").innerHTML=c;
+            document.getElementById("p1").innerText="result="+c;
+        }
+        function multi()
+        {
+            var a=document.getElementById("t1").value;
+            var b=document.getElementById("t2").value;
+            a=parseInt(a);
+            b=parseInt(b);
+            var c=a*b;
+
+           // document.getElementById("p1").innerHTML=c;
+            document.getElementById("p1").innerText="result="+c;
+        }
+        function subs()
+        {
+            var a=document.getElementById("t1").value;
+            var b=document.getElementById("t2").value;
+            a=parseInt(a);
+            b=parseInt(b);
+            var c=a-b;
+
+           // document.getElementById("p1").innerHTML=c;
+            document.getElementById("p1").innerText="result="+c;
+        }
+        function divi()
+        {
+            var a=document.getElementById("t1").value;
+            var b=document.getElementById("t2").value;
+            a=parseInt(a);
+            b=parseInt(b);
+            var c=a/b;
+
+           // document.getElementById("p1").innerHTML=c;
+            document.getElementById("p1").innerText="result="+c;
+        }
+    </script>
+</head>
+<body>
+    enter a first number:<input type="number" id="t1"/>
+    <br><br>
+    enter a second number:<input type="number" id="t2"/>
+    <br><br>
+    <p id="p1"> result</p>
+    <button onclick="add()">add</button>
+    <button onclick="multi()">multi</button>
+    <button onclick="subs()">subs</button>
+    <button onclick="divi()">divi</button>
+</body>
+</html>

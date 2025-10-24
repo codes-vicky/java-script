@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ludo</title>
+
+    <style>
+      #main {
+        height: 800px;
+        width: 800px;
+        background-color: brown;
+        border: 2px solid;
+      }
+      #R1 {
+        height: 300px;
+        width: 800px;
+        background-color: aqua;
+      }
+      #a {
+        height: 300px;
+        width: 300px;
+        background-color: red;
+        float: left;
+      }
+      #a1 {
+        height: 220px;
+        width: 220px;
+        background-color: white;
+        margin: 40px;
+        border: 1px solid;
+      }
+      .a11 {
+        height: 52px;
+        width: 52px;
+        background-color: red;
+        border-radius: 50px;
+        float: left;
+        margin: 28px;
+        border: 1px solid;
+      }
+
+      #b {
+        height: 300px;
+        width: 200px;
+        background-color: white;
+        float: left;
+      }
+      #B {
+        height: 50px;
+        width: 200px;
+      }
+      .b11 {
+        height: 48px;
+        width: 64.5px;
+        border: 1px solid;
+        float: left;
+      }
+      .b12 {
+        height: 48px;
+        width: 64.5px;
+        background-color: rgb(15, 204, 15);
+        border: 1px solid;
+        float: left;
+      }
+
+      #c {
+        height: 300px;
+        width: 300px;
+        background-color: hsl(120, 81%, 46%);
+        float: left;
+      }
+      #c1 {
+        height: 220px;
+        width: 220px;
+        background-color: white;
+        margin: 40px;
+        border: 2px solid;
+      }
+      .c11 {
+        height: 52px;
+        width: 52px;
+        background-color: rgb(7, 192, 7);
+        border-radius: 50px;
+        float: left;
+        margin: 28px;
+        border: 1px solid;
+      }
+      #R2 {
+        height: 200px;
+        width: 800px;
+        background-color: rgb(255, 0, 149);
+        border-top: 2px solid;
+        border-bottom: 1px solid;
+      }
+
+      #R21 {
+        height: 200px;
+        width: 300px;
+        background-color: white;
+        float: left;
+      }
+
+      .r21 {
+        height: 64.5px;
+        width: 48px;
+        border: 1px solid;
+        float: left;
+      }
+      .r22 {
+        height: 64.5px;
+        width: 48px;
+        background-color: red;
+        float: left;
+        border: 1px solid;
+      }
+
+      #R22 {
+        float: left;
+        border-top: 100px solid rgb(17, 214, 17);
+        border-right: 100px solid yellow;
+        border-bottom: 100px solid rgb(5, 5, 126);
+        border-left: 100px solid red;
+      }
+      #R23 {
+        height: 200px;
+        width: 300px;
+        background-color: white;
+        float: left;
+      }
+      #r23 {
+        height: 200px;
+        width: 300px;
+      }
+      .r231 {
+        height: 64.5px;
+        width: 48px;
+        border: 1px solid;
+        float: left;
+      }
+      .r232 {
+        height: 64.5px;
+        width: 48px;
+        background-color: yellow;
+        float: left;
+        border: 1px solid;
+      }
+      #R3 {
+        height: 300px;
+        width: 800px;
+        background-color: blue;
+      }
+      #r1 {
+        height: 300px;
+        width: 300px;
+        background-color: rgb(6, 6, 110);
+        float: left;
+      }
+      #r11 {
+        height: 220px;
+        width: 220px;
+        background-color: white;
+        margin: 40px;
+        border: 2px solid;
+      }
+      .r111 {
+        height: 52px;
+        width: 52px;
+        background-color: rgb(10, 10, 119);
+        border-radius: 50px;
+        float: left;
+        margin: 28px;
+        border: 1px solid;
+      }
+      #r2 {
+        height: 300px;
+        width: 200px;
+        background-color: aliceblue;
+        float: left;
+      }
+      .r211 {
+        height: 48px;
+        width: 64.5px;
+        border: 1px solid;
+        float: left;
+      }
+      .r212 {
+        height: 48px;
+        width: 64.5px;
+        border: 1px solid;
+        float: left;
+        background-color: rgb(2, 2, 94);
+      }
+      #r3 {
+        height: 300px;
+        width: 300px;
+        background-color: yellow;
+        float: left;
+      }
+      #r31 {
+        height: 220px;
+        width: 220px;
+        background-color: white;
+        margin: 40px;
+        border: 2px solid;
+      }
+      .r311 {
+        height: 52px;
+        width: 52px;
+        background-color: yellow;
+        border-radius: 50px;
+        float: left;
+        margin: 28px;
+        border: 1px solid;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="main">
+      <div id="R1">
+        <div id="a">
+          <div id="a1">
+            <div class="a11"></div>
+            <div class="a11"></div>
+            <div class="a11"></div>
+            <div class="a11"></div>
+          </div>
+        </div>
+        <div id="b">
+          <div id="B">
+            <div class="b11"></div>
+            <div class="b11"></div>
+            <div class="b11"></div>
+          </div>
+          <div id="B">
+            <div class="b11"></div>
+            <div class="b12"></div>
+            <div class="b12"></div>
+          </div>
+          <div id="B">
+            <div class="b11"></div>
+            <div class="b12"></div>
+            <div class="b11"></div>
+          </div>
+          <div id="B">
+            <div class="b11"></div>
+            <div class="b12"></div>
+            <div class="b11"></div>
+          </div>
+          <div id="B">
+            <div class="b11"></div>
+            <div class="b12"></div>
+            <div class="b11"></div>
+          </div>
+          <div id="B">
+            <div class="b11"></div>
+            <div class="b12"></div>
+            <div class="b11"></div>
+          </div>
+        </div>
+        <div id="c">
+          <div id="c1">
+            <div class="c11"></div>
+            <div class="c11"></div>
+            <div class="c11"></div>
+            <div class="c11"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="R2">
+        <div id="R21">
+          <div class="r21"></div>
+          <div class="r22"></div>
+          <div class="r21"></div>
+          <div class="r21"></div>
+          <div class="r21"></div>
+          <div class="r21"></div>
+          <div class="r21"></div>
+          <div class="r22"></div>
+          <div class="r22"></div>
+          <div class="r22"></div>
+          <div class="r22"></div>
+          <div class="r22"></div>
+          <div class="r21"></div>
+          <div class="r21"></div>
+          <div class="r21"></div>
+          <div class="r21"></div>
+          <div class="r21"></div>
+          <div class="r21"></div>
+        </div>
+        <div id="R22"></div>
+        <div id="R23">
+          <div id="r23">
+            <div class="r231"></div>
+            <div class="r231"></div>
+            <div class="r231"></div>
+            <div class="r231"></div>
+            <div class="r231"></div>
+            <div class="r231"></div>
+            <div class="r232"></div>
+            <div class="r232"></div>
+            <div class="r232"></div>
+            <div class="r232"></div>
+            <div class="r232"></div>
+            <div class="r231"></div>
+            <div class="r231"></div>
+            <div class="r231"></div>
+            <div class="r231"></div>
+            <div class="r231"></div>
+            <div class="r232"></div>
+            <div class="r231"></div>
+          </div>
+        </div>
+      </div>
+      <div id="R3">
+        <div id="r1">
+          <div id="r11">
+            <div class="r111"></div>
+            <div class="r111"></div>
+            <div class="r111"></div>
+            <div class="r111"></div>
+          </div>
+        </div>
+        <div id="r2">
+          <div class="r211"></div>
+          <div class="r212"></div>
+          <div class="r211"></div>
+          <div class="r211"></div>
+          <div class="r212"></div>
+          <div class="r211"></div>
+          <div class="r211"></div>
+          <div class="r212"></div>
+          <div class="r211"></div>
+          <div class="r211"></div>
+          <div class="r212"></div>
+          <div class="r211"></div>
+          <div class="r212"></div>
+          <div class="r212"></div>
+          <div class="r211"></div>
+          <div class="r211"></div>
+          <div class="r211"></div>
+          <div class="r211"></div>
+        </div>
+        <div id="r3">
+          <div id="r31">
+            <div class="r311"></div>
+            <div class="r311"></div>
+            <div class="r311"></div>
+            <div class="r311"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

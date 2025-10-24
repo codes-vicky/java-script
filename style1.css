@@ -1,0 +1,313 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:white;
+    padding: 10px 20px;
+    color: #000;
+
+  
+    box-shadow: 5px 10px 8px #ccc,inset -5px 8px 8px #ccc;
+}
+.logoimag{
+    height: 25px;
+    width: 25px;
+  border-radius: 50%;
+    margin-right: 10px;
+}
+
+.navbar .logo a {
+    color: #000;
+    text-decoration: none;
+    font-size: 24px;
+   margin-left: 8px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    color: #000;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 15px;
+}
+.nav-links li a:hover{
+   background-color: blue;
+   height: 35px;
+   width: 20px;
+   padding: 15px;
+   transition: 0.1s;
+   border-radius: 15px;
+
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    width: 25px;
+    height: 3px;
+    background-color: #000;
+    margin: 3px 0;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #000;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        margin: 10px 0;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+}
+.body-cantainer{
+    height: 600px;
+   
+    width: 100%;
+   
+    
+}
+.overlay-content{
+   position: absolute;
+   top: 50%;
+   left: 25%;
+   transform: translate(-50%,-30%);
+   color: #000;
+   text-align: left;
+   background-color:transparent;
+   padding: 20px;
+   border-radius: 8px;
+   font-size: 25px;
+   margin: 0px auto;
+   
+  
+}
+.overlay-content:hover{
+    box-shadow: 10px 10px 5px #ccc,inset 10px 10px 5px #ccc;
+}
+.body-cantainer{
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  border-image: fill 0 linear-gradient(#0001,#000       );
+}
+.bodyimag{
+    height: 600px;
+    width: 100%;
+    display: block;
+}
+.content-row{
+    height: 150px;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 10px 10px 5px #ccc,inset 10px 10px 5px #ccc;
+}
+.h2,.para{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: px;
+    text-align: center;
+    padding: 4px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.colunmrow{
+   
+    height: 500px;
+    width: 100%;
+    
+
+}
+.colunmrow2{
+  
+    height: 350px;
+    width: 100%;
+}
+.colunm{
+    
+    height: 251px;
+    width: 20%;
+    display: flex;
+    float: left;
+    margin-left: 10%;
+    margin-top: 50px ;
+    box-shadow:10px 0px 5px #ccc, 10px 10px 5px #ccc;
+     border-radius: 10px 10px 0px 0px;
+}
+.contentdiv{
+   
+    columns: 200px;
+   column-gap: 10px;
+   width: 20%;
+    float: left;
+    margin-left: 10% ;
+    box-shadow:  10px 10px 5px #ccc, inset 5px 5px 5px #ccc;
+     border-radius: 0px 0px 10px 10px;
+}
+h2,.para3{
+   column-span: all;
+   
+    display: inline-block   ;
+   
+}
+.h2{
+ margin-bottom: 0px;
+}
+.medicalcauncelling{
+    height: 250px;
+    width: 100%;
+    position: relative;
+    max-width: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+.colunm2{
+    height: 251px;
+    width: 23%;
+    display: flex;
+    float: left;
+    margin-left: 8%;
+    margin-top: 50px ;
+    box-shadow:4px 4px 2px #ccc,  inset 4px  4px 2px #ccc;
+     border-radius: 10px 10px 10px 10px;
+}.colunm2:hover{
+    box-shadow:10px 10px 5px #ccc,  inset 10px  10px 5px #ccc;
+}
+
+.innercol1{
+    height: 100%;
+    width: 30%;
+    
+    border-radius: 10px 0px 0px 10px;
+
+}
+.innercol{
+    height: 100%;
+    width: 70%;
+   
+    border-radius: 0px 10px 10px 0px;
+}
+.iconimages{
+    height: 45px;
+    width: 45px;
+    margin-top: 100px;
+    margin-left: 25px;
+   
+    position: relative;
+    background: transparent;
+}
+.healthcontent{
+    font-size: 15px;
+    padding: 0px;
+ margin-top: 2px;
+     position: relative;
+     font-family: 'Times New Roman', Times, serif;
+}
+.healthcontent2{
+    margin: px;
+    margin-top: 65px;
+    padding-bottom: auto;
+    font-size: 20px;
+}
+.formrow{
+    height: 400px;
+   width: 700px;
+  
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-left: 27.5%;
+   
+}
+#formshadow{
+    box-shadow: 4px 4px 1px #ccc,inset 4px 4px 1px #ccc;
+}
+#formshadow:hover{
+    box-shadow: 10px 10px 5px #ccc,inset 10px 10px 5px #ccc;
+    border-radius: 10px;
+    transition: 0.2s  ease-in-out;
+}
+.contactus{
+   margin-left: 100px;
+  text-align: center;
+   
+    
+}
+tr{
+    margin: 55px;
+    width: 100%;
+}
+.forninput{
+   margin-bottom: 10px;
+    height: 50px;
+}
+.btn{
+   
+   margin-top: 25px;
+   padding: 25px;
+   margin-left: 180px;
+   background-color: green;
+  
+}
+.webfooter{
+    height: 250px;
+    width: 100%;
+   margin-bottom: 20px;
+    margin-top: 10px;
+}
+.webfooter:hover{
+ box-shadow: 15px 15px 10px #d7b0b0 , inset 15px 15px 10px #d7b0b0;
+ border-radius: 15px;
+}
+.footercontent{
+   
+    
+    float: left;
+    height: 200px;
+    width: 350px;
+    margin-top: 25px;
+    margin-left: 8%;
+    color:red;
+    justify-content: space-between;
+    align-items: center;
+} .a4{
+    text-decoration: none;
+    color: #000;
+}

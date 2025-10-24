@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0px;
+        }
+        .container{
+            background-color:rgb(110, 190, 190);
+             padding: 20px;
+             border-radius: 10px;
+            text-align: center;
+            width:300px;
+            box-shadow: 5px 5px 20px 5px ;
+        }
+        h1{
+            margin-bottom: 20px;
+        }
+        .input-container{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        input[type="text"]{
+            width: 65%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button{
+            padding: 10px;
+            background-color: rgb(97, 97, 233);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+
+        }
+        button:hover{
+            background-color: #c47214;
+        }
+        .population{
+            margin-top: 20px;
+        }
+    </style>
+
+
+</head>
+<body>
+    <div class="container">
+        <h1>population app</h1>
+        <div class="input-container">
+            <input type="text" placeholder="enter city name" id="popuinput">
+            <button onclick="getpopulation()">Get population</button>
+        </div>
+        <div id="PopulationDetails" class="population">
+
+        </div>
+    </div>
+    <script src="pop.js"></script>
+</body>
+</html>

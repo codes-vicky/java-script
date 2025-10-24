@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function validationform(){
+            //validate anme( letters and space only)
+            const name=document.getElementById("name").value;
+            const namepattern=/^[A-Za-z\s]+$/;
+            if(!namepattern.test(name)){
+                alert("please enter valid name or space only")
+                return false;
+            }
+            //validate email
+            const email=document.getElementById("email").value;
+            const emailPattern= /^[a-zA-Z0-9._%+=]+@email\.com$/;
+            if(!emailPattern.test(email)){
+                alert(" please valid email");
+                return false;
+            }
+            // validate mobile
+            const mobileno=document.getElementById("mobileno").value;
+            const mobilenopattern= /^[6789]\d{9}$/;
+            if(!mobilenopattern.test(mobileno)){
+                alert("please valid mobileno");
+                return false;
+            }
+            return true;
+        }
+    </script>
+
+</head>
+<body>
+    <form onsubmit="return validationform()">
+    enter your name:<input type="text" id="name"/>
+    enter your email:<input type="email" id="email"/>
+    enter your mobileno:<input type="mobileno" id="mobileno"/>
+    <button type="submit">submit</button>
+</form>
+</body>
+</html>

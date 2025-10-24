@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="handlechange()">
+    <label for="dropdown">select an option</label>
+    <select id="dropdown" onchange="handlechange()">
+    <option value="option 1">option 1</option>
+    <option value="option 2">option 2</option>
+    <option value="option 3">option 3</option>
+    <option value="option 4">option 4</option>
+</select>
+<p id="result"></p>
+<script>
+    function handlechange(){
+        var a=document.getElementById("dropdown").value;
+        document.getElementById("result").innerHTML=a;
+        
+    }
+</script>
+</body>
+</html>

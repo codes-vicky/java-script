@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #z{
+          height: 100px;
+          width: 100px;
+          border: 1px solid;
+          /*animation-name: abc;
+          animation-duration: 1s;
+             position: absolute;
+             animation-iteration-count: infinite;
+             animation-direction: alternate;
+             animation-delay:3s;*/
+             position: absolute;
+             animation: abc 1s infinite alternate 3s; /* standard css*/
+
+      }
+      @keyframes abc
+      {
+                0%{background: blue;top:0px;left:0px}
+              25%{background: green;top:0px;left:500px}
+               
+              50%{background:red ; top:400px;left:500px}
+              75%{background:orange ; top:400px;left:0px}
+              100%{background:black ; top:0px;left:0px}
+      }
+    </style>
+  </head>
+  <body>
+    <div id="z"></div>
+  </body>
+</html>
